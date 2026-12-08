@@ -22,8 +22,8 @@
 
 #include "cJSON.h"
 
-#define WIFI_SSID       "Karotias"
-#define WIFI_PASSWORD   "Piku@3103"
+#define WIFI_SSID       "Second floor 2"
+#define WIFI_PASSWORD   "12341234"
 
 #define TELEMETRY_PORT  5006
 #define COMMAND_PORT    5007
